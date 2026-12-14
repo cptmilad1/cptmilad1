@@ -3,6 +3,7 @@
 <h3>Full Stack Developer...</h3>
 <h4>im a full stack developer focused on building modern and scalable web applications.</h4>
 
+<a href='https://portofolio-eosin-seven-80.vercel.app/'>Click to See my Portofolio</a>
 <h2>Tech Stack:</h2>
 <table width="100%" align="center">
   <tr width="100%">
