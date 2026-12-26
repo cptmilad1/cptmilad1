@@ -1,41 +1,36 @@
-<h1 align="center">Hi🤞 im MiLad Beheshti!</h1>
+<h1 align="center">Hi, I'm MiLad 👋</h1>
 
-<h3>Full Stack Developer...</h3>
-<h4>im a full stack developer focused on building modern and scalable web applications.</h4>
+<p align="center">
+  Full-stack developer building practical web applications with React, Node.js, and PostgreSQL.
+</p>
 
-<a href='https://portofolio-eosin-seven-80.vercel.app/'>Click to See my Portofolio</a>
-<h2>Tech Stack:</h2>
-<table width="100%" align="center">
-  <tr width="100%">
-    <th>FRONTEND</th>
-    <th>BACKEND</th>
-    <th>DATABASE</th>
-    <th>Learning</th>
-  </tr>
-  <tr>
-    <td><em>HTML</em><br/>
-      <em>CSS</em><br/>
-      <em>JS</em><br/>
-      <em>ReactJS</em><br/>
-      <em>Tailwindcss</em><br/>
-      <em>GSAP</em><br/>
-      <em>AOS</em>
-    </td>
-    <td>
-      <em>NodeJS</em><br/>
-      <em>Express</em><br/>
-      <em>Rest API</em><br/>
-      <em>JWT and Authorization</em>
-    </td>
-    <td>
-      <em>PostgreSQL</em><br/>
-      <em>MongoDB</em>
-    </td>
-    <td>
-      <em>NextJS</em><br/>
-      Flutter<br/>
-      ThreeJS<br/>
-      Docker<br/>
-      Advanced BE Dev...</td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://portofolio-eosin-seven-80.vercel.app/">Portfolio</a>
+</p>
+
+## About
+
+I enjoy turning product ideas into maintainable web applications, working across frontend interfaces, REST APIs, authentication, and relational data.
+
+## Technology
+
+| Frontend | Backend | Data |
+| --- | --- | --- |
+| HTML, CSS, JavaScript | Node.js, Express | PostgreSQL |
+| React, React Router | REST APIs, JWT | MongoDB |
+| Tailwind CSS, GSAP | Socket.IO | |
+
+## Currently exploring
+
+- Next.js and TypeScript
+- Three.js
+- Docker and backend architecture
+
+## Featured repositories
+
+- [RAH](https://github.com/cptmilad1/RAH) - parcel delivery and ride-service platform.
+- [Cafe-management](https://github.com/cptmilad1/Cafe-management) - cafe management application.
+- [Cafe_Menu](https://github.com/cptmilad1/Cafe_Menu) - cafe menu application.
+
+---
+<p align="center">Thanks for visiting my profile.</p>
